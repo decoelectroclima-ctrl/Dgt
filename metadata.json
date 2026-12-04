@@ -1,0 +1,6 @@
+{
+  "name": "Carnet C",
+  "description": "Aplicación de estudio intensivo para aprobar la teórica del carnet de conducir tipo C de la DGT en tiempo récord: fichas de estudio por lección, test autocorregidos, simulacros oficiales, preguntas trampa y explicaciones detalladas de fallos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
